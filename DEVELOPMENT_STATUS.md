@@ -15,3 +15,5 @@ Dedicated Neon connection unavailable through connector; Vercel project creation
 Rechecked Vercel team and repo: no matching project; project creation denied (403). Neon list/search connector methods unavailable. New readiness checks and request guards added in preview; no live provisioning or paid provider requests.
 
 - Added owner storage usage inventory, shared quota across document/media/provider routes, bounded object reads, draft duplication and atomic bulk status changes with audit (migration 016). Latest browser and integration checks pending at this update.
+
+- Added local CI-only filesystem object store, with loopback disposable database and temporary directory enforcement, plus actual binary upload/publish/permission browser workflow. This is not a live S3 connection.
