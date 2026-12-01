@@ -6,3 +6,5 @@ POST /api/assistant/interpret: same origin, signed in, opt-in per request, exter
 External communications are not enabled; internal automation is simulation only. See source and deployment guide for current endpoint/operation details.
 
 GET /api/ready: sanitized 200 when database, minimum migration and seeded published catalog are present; 503 otherwise. Owner integrations UI has detailed check. Login, saved writes and external assistant use bounded streamed text and configured same-origin validation. Storage quota combines archived and active media/documents and provider imports, and reads validate bounded object size. Bulk property status applies up to 50 authorized IDs atomically; duplication copies public specs to a new draft only, with audit.
+
+Multipart media/document routes now enforce byte limits on the streamed body before parsing; file input is checked by FormData type and content validation. Public property history and locality summaries use published demo records only. Customer watchlist reads changes since saving and allows explicit removal of unavailable saved references. No external notification is dispatched.

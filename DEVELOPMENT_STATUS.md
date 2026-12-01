@@ -17,3 +17,10 @@ Rechecked Vercel team and repo: no matching project; project creation denied (40
 - Added owner storage usage inventory, shared quota across document/media/provider routes, bounded object reads, draft duplication and atomic bulk status changes with audit (migration 016). Latest browser and integration checks pending at this update.
 
 - Added local CI-only filesystem object store, with loopback disposable database and temporary directory enforcement, plus actual binary upload/publish/permission browser workflow. This is not a live S3 connection.
+
+## December 1 customer catalog expansion
+- Streaming multipart bounds and explicit validation diagnostics for media and documents; fixed browser test waiting for the actual property UUID.
+- Migration 017 records changes to asking price and purpose; public views only show changes between published fictional listings, never draft prices.
+- Added per-square-foot asking price, ranked similar properties, customer preference recommendations, saved-property updates and cleanup of unavailable saved references.
+- Added catalog-derived locality overview and individual pages for 10 areas; sale and rental medians are separate and explicitly fictional. Keyword search, maximum area, minimum bathrooms, same-purpose unit price sort, individual browser saved-search removal.
+- No deployment or external provider activity in this batch. CI status recorded separately; cloud storage remains unverified.
