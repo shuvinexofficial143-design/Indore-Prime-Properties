@@ -24,3 +24,5 @@ Rechecked Vercel team and repo: no matching project; project creation denied (40
 - Added per-square-foot asking price, ranked similar properties, customer preference recommendations, saved-property updates and cleanup of unavailable saved references.
 - Added catalog-derived locality overview and individual pages for 10 areas; sale and rental medians are separate and explicitly fictional. Keyword search, maximum area, minimum bathrooms, same-purpose unit price sort, individual browser saved-search removal.
 - No deployment or external provider activity in this batch. CI status recorded separately; cloud storage remains unverified.
+
+Verified full CI 46656324344 on 19f5f18: 43 unit + 14 DB + 20 browser tests passed, including actual disposable-file upload workflow and saved updates. Latest search revision 301f814 passed unit/DB/typecheck/build; browser result not yet verified at documentation time. No Vercel operation performed in this batch.
