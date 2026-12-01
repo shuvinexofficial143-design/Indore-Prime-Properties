@@ -1,13 +1,10 @@
-# Test report
+# December 1 coding and verification report
 
-Verified code commit: d93b49811179c923f08b88fa79886fe0ed24cfd7
-CI: https://github.com/shuvinexofficial143-design/Indore-Prime-Properties/actions/runs/45819665470 (success)
-
-- Unit tests: 15 passed, 0 failed.
-- PostgreSQL integration: 4 passed, 0 failed; migrations and seed ran twice successfully.
-- TypeScript and production build: passed.
-- HTTP smoke: passed.
-- Chromium Playwright: 6 passed, 0 failed (7.8s). Includes five responsive viewport widths, catalog, saved/compare/EMI, actual 3D and 360 WebGL canvases, protected owner property creation, enquiry-to-CRM, demo center, rule-based assistant and PWA metadata.
-- Prior corrected CI 45819173970 passed 5/5 browser tests after explicit Status accessible label fix.
-
-Limitations: test DB is disposable; live Neon, Vercel and S3 are not provisioned or tested. Actual AI generation, external communication providers, native/PWA device installation and full security/accessibility auditing remain unverified. Manual studio and preview code are not equivalent to completed production integrations. No production merge.
+Fully verified application revision: 19f5f181e7e65ffdf5f50871538de1c586233f57.
+CI: https://github.com/shuvinexofficial143-design/Indore-Prime-Properties/actions/runs/46656324344 — successful.
+- 43 unit tests, 14 disposable PostgreSQL integration tests and 20 Chromium tests passed (77 total).
+- Repeated migrations and seed, database readiness, TypeScript, production build, HTTP smoke and protected routes passed.
+- Binary media/document uploads, private reads, publication/unpublication, authorized agent access and revocation passed using the isolated CI filesystem, not live S3.
+- Earlier upload failure: the test extracted a property ID before navigation completed. Bounded multipart validation, safe diagnostics and explicit wait for a property UUID were added. Earlier CI 46656103815 also passed 43 unit, 13 DB and 19 browser tests.
+- Subsequent application revision 301f81418a6f32c22bf01310c5c458681173955e adds keyword/area/bathroom search, same-purpose unit-price sorting and saved-search removal. CI 46656615613 had passed unit, migration, seed, preflight, database integration, typecheck and build at the time this report was written; final browser result was not yet confirmed.
+- No Vercel actions in this coding batch, as requested. No live Neon, S3 or external paid provider calls verified. Catalog statistics and asking prices are fictional, not market data. Full production security, native-device testing and accessibility audits remain outstanding.

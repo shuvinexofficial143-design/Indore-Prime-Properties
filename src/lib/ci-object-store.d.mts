@@ -1,0 +1,1 @@
+export function ciStorageRoot(env?:Record<string,string|undefined>):string|null;export function ciPut(root:string,key:string,body:Uint8Array):Promise<void>;export function ciGet(root:string,key:string):Promise<Buffer>;export function ciDelete(root:string,key:string):Promise<void>;

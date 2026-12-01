@@ -1,0 +1,1 @@
+import {db,databaseConfigured} from "../src/lib/db.mjs";import {checkReadiness} from "../src/lib/readiness.mjs";const result=await checkReadiness();console.log(JSON.stringify(result));if(result.status!=="ready")process.exitCode=1;if(databaseConfigured())try{await db().end();}catch{process.exitCode=1;}

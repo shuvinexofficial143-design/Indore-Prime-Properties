@@ -1,0 +1,1 @@
+export const requiredMigration:string;export type Readiness={status:"ready"|"limited"|"unavailable";database:string;schema:string;catalog:string};export function checkReadiness():Promise<Readiness>;

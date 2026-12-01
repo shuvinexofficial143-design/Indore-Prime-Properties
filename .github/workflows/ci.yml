@@ -34,15 +34,17 @@ jobs:
       - run: npm run db:migrate
       - run: npm run db:seed
       - run: npm run db:seed
+      - run: npm run db:preflight
       - run: npm run test:db
       - run: npm run typecheck
       - run: npm run build
       - run: npx playwright install --with-deps chromium
       - name: HTTP and browser tests
         run: |
+          export INDORE_CI_MEDIA_DIR="$(mktemp -d /tmp/indore-ci-media-XXXXXXXX)"
           npm run start > /tmp/indore-server.log 2>&1 &
           pid=$!
-          trap 'kill "$pid" 2>/dev/null || true; cat /tmp/indore-server.log' EXIT
+          trap 'kill "$pid" 2>/dev/null || true; cat /tmp/indore-server.log; rm -rf -- "$INDORE_CI_MEDIA_DIR"' EXIT
           for i in $(seq 1 30); do
             if curl -fsS http://localhost:3000/api/health >/dev/null; then break; fi
             sleep 1
