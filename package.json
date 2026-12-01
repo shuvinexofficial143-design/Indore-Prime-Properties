@@ -15,7 +15,8 @@
     "db:seed": "node --env-file-if-exists=.env.local scripts/seed.mjs",
     "db:bootstrap-user": "node --env-file-if-exists=.env.local scripts/bootstrap-user.mjs",
     "test:db": "node --test tests/database.integration.mjs",
-    "test:browser": "playwright test"
+    "test:browser": "playwright test",
+    "db:preflight": "node --env-file-if-exists=.env.local scripts/preflight.mjs"
   },
   "dependencies": {
     "next": "16.4.6",

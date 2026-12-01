@@ -1,0 +1,1 @@
+import {checkReadiness} from "@/lib/readiness.mjs";export const dynamic="force-dynamic";export const runtime="nodejs";export async function GET(){const result=await checkReadiness();return Response.json({status:result.status,scope:"application-readiness"},{status:result.status==="ready"?200:503,headers:{"Cache-Control":"no-store"}});}

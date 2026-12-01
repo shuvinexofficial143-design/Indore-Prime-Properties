@@ -1,4 +1,5 @@
 import "server-only";
+import {originAllowed} from "./request-guards.mjs";
 import {cookies} from "next/headers";
 import {redirect} from "next/navigation";
 import {sessionUser} from "./auth-store.mjs";
@@ -19,9 +20,4 @@ export async function requireRole(role:Role):Promise<SessionUser>{
  if(user.role!==role)redirect(roleHome(user.role));
  return user;
 }
-export function validOrigin(req:Request){
- try{
- const expected=new URL(process.env.APP_ORIGIN||req.url).origin;
- return req.headers.get("origin")===expected;
- }catch{return false;}
-}
+export function validOrigin(req:Request){return originAllowed(req);}

@@ -9,7 +9,7 @@ const config: NextConfig = {
       { key: "X-Frame-Options", value: "DENY" },
       { key: "Content-Security-Policy", value: "frame-ancestors 'none'; object-src 'none'; base-uri 'self'" },
       { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" }
-    ] }];
+    ] },{source:"/sw.js",headers:[{key:"Cache-Control",value:"no-cache, no-store, must-revalidate"},{key:"Service-Worker-Allowed",value:"/"}]},{source:"/api/:path*",headers:[{key:"Cache-Control",value:"private, no-store"}]}];
   }
 };
 export default config;

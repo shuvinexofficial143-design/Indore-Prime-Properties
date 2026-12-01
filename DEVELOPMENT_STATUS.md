@@ -10,3 +10,6 @@ Branch preview/advanced-completion, draft PR #6. No production merge, external s
 
 ## Remaining live dependencies
 Dedicated Neon connection unavailable through connector; Vercel project creation previously returned 403. No S3 bucket/credentials configured. No actual Meta, WhatsApp, Instagram or calling integrations; only simulation/internal attribution. Actual provider calls, large media uploads, verified property photographs, accurate measured reconstruction, native device/PWA installation and comprehensive security/accessibility audit remain unverified. Preview code is not a live production deployment.
+
+## December 1 release hardening
+Rechecked Vercel team and repo: no matching project; project creation denied (403). Neon list/search connector methods unavailable. New readiness checks and request guards added in preview; no live provisioning or paid provider requests.
