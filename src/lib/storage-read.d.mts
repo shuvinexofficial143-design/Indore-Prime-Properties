@@ -1,0 +1,1 @@
+export function boundedObject(body:unknown,expected?:number,max?:number):Promise<Buffer>;
