@@ -1,1 +1,2 @@
 import type {SessionUser} from "./auth";export function savedSlugs(actor:SessionUser|null):Promise<string[]>;export function setSaved(actor:SessionUser|null,slug:string,wanted:boolean):Promise<boolean>;
+export type SavedUpdate={id:string;slug:string;title:string;old_price_paise:string;new_price_paise:string;purpose:string;changed_at:Date};export function savedUpdates(actor:SessionUser|null):Promise<{unavailable:number;changes:SavedUpdate[]}>;export function clearUnavailableSaved(actor:SessionUser|null):Promise<number|null>;
